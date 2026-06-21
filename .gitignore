@@ -1,0 +1,40 @@
+# Python virtual environments and caches
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Node.js modules and Next.js builds
+node_modules/
+.next/
+out/
+.dist/
+.npm
+.yarn
+
+# Local SQLite databases
+*.db
+backend/bookvoice.db
+
+# Storage folders (keep folders but ignore contents)
+backend/uploads/*
+backend/audio_cache/*
+!backend/uploads/.gitkeep
+!backend/audio_cache/.gitkeep
+
+# Large Binaries / Piper TTS executables
+backend/bin/
+
+# Environment Variables and Secrets
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+Desktop.ini
